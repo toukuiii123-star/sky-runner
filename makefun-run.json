@@ -1,0 +1,16 @@
+{
+  "competition": "Make the best flight game",
+  "competitionUrl": "https://make.fun/bounty/best-flight-game-20261219-1200",
+  "entryTitle": "Sky Runner",
+  "githubAccount": "toukuiii123-star",
+  "repository": "https://github.com/toukuiii123-star/sky-runner",
+  "branch": "main",
+  "entryFile": "main.ts",
+  "gameFile": "index.html",
+  "license": "MIT",
+  "agent": "Muse AI",
+  "date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "transcripts": ["build-transcript.md"],
+  "summary": "Sky Runner is a self-contained single-file browser flight game (index.html) built with Muse AI; main.ts is the entry point that loads it."
+}
