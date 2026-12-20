@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200) [![rank](https://make.fun/badge/best-flight-game-20261219-1200/toukuiii123-star/sky-runner/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200) [![reward](https://make.fun/badge/best-flight-game-20261219-1200/toukuiii123-star/sky-runner/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+
+Competition: https://make.fun/bounty/best-flight-game-20261219-1200
+
 # Sky Runner
 
 Sky Runner is a browser flight game built with Muse AI for the make.fun "Make the best flight game" competition. Pilot your plane through the sky, weave between obstacles, collect pickups, and survive as long as you can while the flight gets faster and more challenging.
